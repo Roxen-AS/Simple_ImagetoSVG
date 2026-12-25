@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Container, Button, Form, Row, Col } from 'react-bootstrap';
-import "/workspaces/Simple_ImagetoSVG/image-to-svg-converter/src/App.css"
+import "./App.css"
  
 function App() {
   const [imageFile, setImageFile] = useState(null);
