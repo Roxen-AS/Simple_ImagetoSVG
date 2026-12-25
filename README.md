@@ -1,5 +1,13 @@
 # Simple_ImagetoSVG
 
-Simple Image to SVG converter:
+**Live Demo:** https://image-to-svg-converter-swart.vercel.app/
 
-Usage of react-bootstrap
+Simple Image to SVG converter built with React and React Bootstrap.
+
+## Run Locally
+
+```bash
+cd image-to-svg-converter
+npm install
+npm start
+```
